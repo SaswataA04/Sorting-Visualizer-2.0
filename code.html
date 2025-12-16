@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>DSA Sorting Visualizer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- CONTROLS -->
+    <div class="panel controls">
+        <h2>Controls</h2>
+
+        <button id="generateArrayBtn">Generate Array</button>
+
+        <input id="customArrayInput" placeholder="e.g. 5,3,8,1" />
+        <button id="insertArrayBtn">Use Array</button>
+
+        <select id="algorithmSelect">
+            <option value="bubbleSort">Bubble Sort</option>
+            <option value="selectionSort">Selection Sort</option>
+            <option value="insertionSort">Insertion Sort</option>
+        </select>
+
+        <label>Array Size</label>
+        <input type="range" id="sizeSlider" min="5" max="50" value="10">
+        <span id="sizeLetter"></span>
+
+        <label>Speed</label>
+        <input type="range" id="speedControl" min="0.1" max="5" step="0.1" value="1">
+        <span id="speedValue"></span>
+
+        <button id="startSortBtn">Start</button>
+        <button id="pauseBtn" disabled>Pause</button>
+        <button id="stepBtn">Step</button>
+    </div>
+
+    <!-- VISUALIZER -->
+    <div class="main-content">
+        <h1>Sorting Visualizer</h1>
+        <div id="visualizer" class="visualizer-area"></div>
+    </div>
+
+    <!-- PSEUDOCODE -->
+    <div class="panel pseudocode-panel">
+        <h2>Pseudocode</h2>
+        <div id="pseudocode-container"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
